@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Agro Forte, Futuro Sustentável — equilíbrio entre produção e meio ambiente.">
+  <title>Agro Forte · Futuro Sustentável</title>
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════════
+       NAVEGAÇÃO
+  ═══════════════════════════════════════════════════════════ -->
+  <nav class="nav" role="navigation" aria-label="Navegação principal">
+    <a href="#" class="nav__logo" aria-label="Agro Forte — página inicial">
+      Agro<span>Forte</span>
+    </a>
+
+    <button class="nav__toggle" aria-expanded="false" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav__links" role="list">
+      <li><a href="#pilares">Pilares</a></li>
+      <li><a href="#galeria">Galeria</a></li>
+      <li><a href="#dados">Impacto</a></li>
+      <li><a href="#tecnologias">Tecnologia</a></li>
+      <li><a href="#contato" class="nav__cta">Participe</a></li>
+    </ul>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════════════════════ -->
+  <section class="hero" aria-label="Seção principal">
+
+    <!-- Fundo: cor sólida como fallback, imagem sobre ela -->
+    <div class="hero__bg" aria-hidden="true">
+      <img
+        src="assets/hero.svg"
+        alt=""
+        role="presentation"
+      >
+    </div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <div class="hero__tag" aria-label="Categoria">🌿 Movimento Nacional · Brasil 2025</div>
+
+      <h1 class="hero__title">
+        Agro Forte,<br>
+        <em>Futuro</em><br>
+        Sustentável
+      </h1>
+
+      <p class="hero__desc">
+        O equilíbrio entre produção agrícola robusta e preservação ambiental
+        não é uma utopia — é a única condição que garante alimentos, riqueza
+        e natureza para as próximas gerações.
+      </p>
+
+      <div class="hero__btns">
+        <a href="#pilares" class="btn-primary">Conheça o movimento</a>
+        <a href="#dados"   class="btn-outline">Ver impacto em dados</a>
+      </div>
+    </div>
+
+    <div class="hero__stats" aria-label="Estatísticas rápidas">
+      <div class="hero__stat">
+        <div class="hero__stat-num">283M</div>
+        <div class="hero__stat-label">ha agricultáveis no Brasil</div>
+      </div>
+      <div class="hero__stat">
+        <div class="hero__stat-num">66%</div>
+        <div class="hero__stat-label">matas nativas preservadas</div>
+      </div>
+      <div class="hero__stat">
+        <div class="hero__stat-num">R$1,7T</div>
+        <div class="hero__stat-label">PIB do agronegócio 2023</div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       SPLIT — PRODUÇÃO
+  ═══════════════════════════════════════════════════════════ -->
+  <div class="split" id="producao">
+    <div class="split__img">
+      <img
+        src="assets/producao.svg"
+        alt="Lavoura de soja em Mato Grosso"
+        loading="lazy"
+      >
+    </div>
+    <div class="split__text fade-in">
+      <div class="section-tag">Produção</div>
+      <h2 class="section-title">Alimentando o mundo com responsabilidade</h2>
+      <p>
+        O Brasil é o celeiro do planeta. Somos o maior exportador de soja,
+        carne bovina, frango, açúcar e café — produtos que chegam à mesa de
+        bilhões de pessoas em mais de 150 países.
+      </p>
+      <p>
+        Produzir muito não pode significar degradar. A nova geração do
+        agronegócio une alta produtividade com práticas que respeitam o
+        solo, a água e a biodiversidade.
+      </p>
+      <a href="#dados" class="btn-primary" style="align-self: flex-start;">Ver os números</a>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════
+       SPLIT — FLORESTA
+  ═══════════════════════════════════════════════════════════ -->
+  <div class="split split--reverse" id="floresta">
+    <div class="split__text fade-in">
+      <div class="section-tag">Conservação</div>
+      <h2 class="section-title">A floresta é nossa maior riqueza</h2>
+      <p>
+        O Brasil abriga a maior floresta tropical do mundo. A Amazônia
+        regula o clima do planeta, sustenta mais de 10% de toda a
+        biodiversidade terrestre e armazena bilhões de toneladas de carbono.
+      </p>
+      <p>
+        Preservar não é obstáculo para o desenvolvimento — é vantagem
+        competitiva. Países e consumidores exigem produtos de cadeias
+        sustentáveis e transparentes.
+      </p>
+      <a href="#pilares" class="btn-primary" style="align-self: flex-start;">Conheça os pilares</a>
+    </div>
+    <div class="split__img">
+      <img
+        src="assets/floresta.svg"
+        alt="Floresta Amazônica preservada"
+        loading="lazy"
+      >
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════
+       PILARES
+  ═══════════════════════════════════════════════════════════ -->
+  <section class="pilares" id="pilares">
+    <div class="pilares__intro fade-in">
+      <div class="section-tag">Fundamentos</div>
+      <h2 class="section-title">Os três pilares<br>do agro sustentável</h2>
+      <p>
+        Produção forte, meio ambiente preservado e comunidades prósperas
+        formam a tríade inegociável do modelo agrícola do futuro.
+      </p>
+    </div>
+
+    <div class="pilares__grid">
+
+      <article class="pilar fade-in" data-delay="0">
+        <div class="pilar__bg" aria-hidden="true">
+          <img src="assets/pilar1.svg" alt="">
+        </div>
+        <div class="pilar__overlay" aria-hidden="true"></div>
+        <div class="pilar__body">
+          <div class="pilar__num">01</div>
+          <div class="pilar__icon" aria-hidden="true">🌾</div>
+          <h3 class="pilar__title">Produção Responsável</h3>
+          <p class="pilar__text">
+            Maximizar produtividade por hectare usando tecnologias de
+            precisão, reduzindo desperdícios e garantindo segurança alimentar.
+          </p>
+        </div>
+      </article>
+
+      <article class="pilar fade-in" data-delay="120">
+        <div class="pilar__bg" aria-hidden="true">
+          <img src="assets/pilar2.svg" alt="">
+        </div>
+        <div class="pilar__overlay" aria-hidden="true"></div>
+        <div class="pilar__body">
+          <div class="pilar__num">02</div>
+          <div class="pilar__icon" aria-hidden="true">🌳</div>
+          <h3 class="pilar__title">Conservação Ambiental</h3>
+          <p class="pilar__text">
+            Preservar florestas, recuperar matas ciliares, proteger a
+            biodiversidade e reduzir emissões de carbono.
+          </p>
+        </div>
+      </article>
+
+      <article class="pilar fade-in" data-delay="240">
+        <div class="pilar__bg" aria-hidden="true">
+          <img src="assets/pilar3.svg" alt="">
+        </div>
+        <div class="pilar__overlay" aria-hidden="true"></div>
+        <div class="pilar__body">
+          <div class="pilar__num">03</div>
+          <div class="pilar__icon" aria-hidden="true">🤝</div>
+          <h3 class="pilar__title">Justiça Social</h3>
+          <p class="pilar__text">
+            Incluir pequenos agricultores, valorizar comunidades rurais e
+            distribuir os benefícios da cadeia produtiva com equidade.
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       GALERIA MOSAICO
+  ═══════════════════════════════════════════════════════════ -->
+  <section class="galeria" id="galeria">
+    <div class="galeria__header fade-in">
+      <div class="section-tag">Galeria</div>
+      <h2 class="section-title">O campo em imagens</h2>
+    </div>
+
+    <div class="mosaic" role="list" aria-label="Galeria de imagens do agronegócio">
+
+      <div class="mosaic__item mosaic__item--tall" role="listitem">
+        <img src="assets/galeria1.svg" alt="Lavoura extensiva — Mato Grosso" loading="lazy">
+      </div>
+      <div class="mosaic__item" role="listitem">
+        <img src="assets/galeria2.svg" alt="Floresta Amazônica preservada"   loading="lazy">
+      </div>
+      <div class="mosaic__item" role="listitem">
+        <img src="assets/galeria3.svg" alt="Energia solar rural"             loading="lazy">
+      </div>
+      <div class="mosaic__item" role="listitem">
+        <img src="assets/galeria4.svg" alt="Vista aérea de fazenda"          loading="lazy">
+      </div>
+      <div class="mosaic__item" role="listitem">
+        <img src="assets/galeria5.svg" alt="Drone agrícola em operação"      loading="lazy">
+      </div>
+
+    </div>
+
+    <div class="mosaic__caption" aria-hidden="true">
+      <span>Lavoura de soja — Mato Grosso</span>
+      <span>Floresta Amazônica preservada</span>
+      <span>Tecnologia e energia limpa no campo</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       DADOS
+  ═══════════════════════════════════════════════════════════ -->
+  <section class="dados" id="dados">
+    <div class="section-tag">Impacto em números</div>
+    <h2 class="section-title fade-in">O Brasil lidera — e pode liderar ainda mais</h2>
+
+    <div class="dados__grid">
+
+      <div class="dado fade-in" data-delay="0">
+        <div class="dado__num">
+          <span data-count="3" data-suffix="º">3º</span>
+          <span class="dado__unit"> lugar</span>
+        </div>
+        <div class="dado__label">maior produtor de alimentos do mundo</div>
+      </div>
+
+      <div class="dado fade-in" data-delay="100">
+        <div class="dado__num">
+          <span data-count="12" data-suffix="%">12%</span>
+          <span class="dado__unit"> da água</span>
+        </div>
+        <div class="dado__label">doce do planeta está em território nacional</div>
+      </div>
+
+      <div class="dado fade-in" data-delay="200">
+        <div class="dado__num">
+          <span data-count="62" data-prefix="−" data-suffix="%">−62%</span>
+          <span class="dado__unit"> CO₂</span>
+        </div>
+        <div class="dado__label">meta de redução no desmatamento até 2030</div>
+      </div>
+
+      <div class="dado fade-in" data-delay="300">
+        <div class="dado__num">
+          <span data-count="50" data-suffix="M">50M</span>
+          <span class="dado__unit"> ha</span>
+        </div>
+        <div class="dado__label">a recuperar com reflorestamento</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       TECNOLOGIAS
+  ═══════════════════════════════════════════════════════════ -->
+  <section class="tecnologias" id="tecnologias">
+
+    <div class="tecnologias__bg" aria-hidden="true">
+      <img src="assets/tecnologia.svg" alt="">
+    </div>
+    <div class="tecnologias__overlay" aria-hidden="true"></div>
+
+    <div class="tecnologias__content">
+      <div class="tecnologias__header fade-in">
+        <div class="section-tag">Inovação</div>
+        <h2 class="section-title">Tecnologia a serviço do campo</h2>
+        <p>
+          A revolução digital chegou ao agronegócio. Ferramentas que aumentam
+          produtividade e reduzem impacto ambiental estão transformando o
+          campo brasileiro.
+        </p>
+      </div>
+
+      <div class="tecnologias__grid">
+
+        <article class="tec-card fade-in" data-delay="0">
+          <div class="tec-card__icon" aria-hidden="true">🛰️</div>
+          <h3>Agricultura de Precisão</h3>
+          <p>Satélites e sensores mapeiam variabilidade do solo, otimizando insumos e reduzindo desperdícios em até 30%.</p>
+        </article>
+
+        <article class="tec-card fade-in" data-delay="80">
+          <div class="tec-card__icon" aria-hidden="true">🤖</div>
+          <h3>Robótica e IA</h3>
+          <p>Robôs autônomos e machine learning otimizam plantio, monitoramento de pragas e colheita.</p>
+        </article>
+
+        <article class="tec-card fade-in" data-delay="160">
+          <div class="tec-card__icon" aria-hidden="true">🧬</div>
+          <h3>Biotecnologia Verde</h3>
+          <p>Sementes biofortificadas e biofertilizantes reduzem dependência de agroquímicos.</p>
+        </article>
+
+        <article class="tec-card fade-in" data-delay="240">
+          <div class="tec-card__icon" aria-hidden="true">💧</div>
+          <h3>Gestão Hídrica</h3>
+          <p>Sensores de umidade e irrigação por gotejamento garantem uso eficiente da água.</p>
+        </article>
+
+        <article class="tec-card fade-in" data-delay="0">
+          <div class="tec-card__icon" aria-hidden="true">☀️</div>
+          <h3>Energia Renovável</h3>
+          <p>Agrovoltaica une painéis solares e cultivo agrícola, gerando energia limpa e renda extra.</p>
+        </article>
+
+        <article class="tec-card fade-in" data-delay="80">
+          <div class="tec-card__icon" aria-hidden="true">📊</div>
+          <h3>Blockchain Alimentar</h3>
+          <p>Rastreabilidade total garante transparência ao consumidor e valoriza boas práticas.</p>
+        </article>
+
+        <article class="tec-card fade-in" data-delay="160">
+          <div class="tec-card__icon" aria-hidden="true">🌱</div>
+          <h3>Crédito de Carbono</h3>
+          <p>Fazendas que preservam podem monetizar o serviço ambiental no mercado voluntário.</p>
+        </article>
+
+        <article class="tec-card fade-in" data-delay="240">
+          <div class="tec-card__icon" aria-hidden="true">📱</div>
+          <h3>Conectividade Rural</h3>
+          <p>5G e internet via satélite democratizam acesso a dados e serviços digitais no campo.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       CITAÇÃO
+  ═══════════════════════════════════════════════════════════ -->
+  <section class="citacao">
+    <div class="citacao__bg" aria-hidden="true">
+      <img src="assets/citacao.svg" alt="">
+    </div>
+    <div class="citacao__overlay" aria-hidden="true"></div>
+    <div class="citacao__body fade-in">
+      <blockquote>
+        A sustentabilidade não é o inimigo da produção agrícola —
+        é a única condição que garante que haverá produção para sempre.
+      </blockquote>
+      <cite>Princípio do Agro Sustentável Brasileiro</cite>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       CTA / CONTATO
+  ═══════════════════════════════════════════════════════════ -->
+  <section class="cta" id="contato">
+
+    <div class="cta__left fade-in">
+      <div class="section-tag">Participe</div>
+      <h2 class="section-title">Faça parte da mudança</h2>
+      <p>
+        Produtores rurais, consumidores, pesquisadores e cidadãos — todos têm
+        papel nessa transformação. Receba conteúdos exclusivos sobre
+        agronegócio sustentável.
+      </p>
+      <div class="cta__form" role="form" aria-label="Formulário de inscrição">
+        <input
+          type="email"
+          placeholder="Seu melhor e-mail"
+          aria-label="E-mail para inscrição"
+          autocomplete="email"
+        >
+        <button class="btn-primary" type="button">Inscrever</button>
+      </div>
+    </div>
+
+    <div class="cta__right">
+      <img
+        src="assets/cta.svg"
+        alt="Campo agrícola ao entardecer"
+        loading="lazy"
+      >
+      <div class="cta__right-overlay">
+        <div class="cta__badge">
+          <strong>+5.000</strong>
+          <span>produtores já conectados ao movimento</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <a href="#" class="footer__logo" aria-label="Agro Forte">
+      Agro<span>Forte</span>
+    </a>
+    <p>© 2025 · Agro Forte, Futuro Sustentável · Brasil</p>
+    <nav class="footer__links" aria-label="Links do rodapé">
+      <a href="#">Sobre</a>
+      <a href="#">Política</a>
+      <a href="#">Contato</a>
+    </nav>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

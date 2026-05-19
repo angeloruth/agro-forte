@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87CEAB"/>
+      <stop offset="100%" stop-color="#d4e8c2"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a9e54"/>
+      <stop offset="100%" stop-color="#2d6a35"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <rect y="500" width="1920" height="580" fill="url(#field)"/>
+  <ellipse cx="960" cy="480" rx="1100" ry="120" fill="#3a8844" opacity="0.6"/>
+  <!-- linhas de plantio -->
+  <g stroke="#2d6a35" stroke-width="2" opacity="0.4">
+    <line x1="0" y1="600" x2="1920" y2="580"/>
+    <line x1="0" y1="650" x2="1920" y2="625"/>
+    <line x1="0" y1="700" x2="1920" y2="670"/>
+    <line x1="0" y1="760" x2="1920" y2="730"/>
+    <line x1="0" y1="830" x2="1920" y2="800"/>
+    <line x1="0" y1="920" x2="1920" y2="890"/>
+  </g>
+  <!-- sol -->
+  <circle cx="1600" cy="180" r="90" fill="#d4a843" opacity="0.7"/>
+  <circle cx="1600" cy="180" r="120" fill="#d4a843" opacity="0.2"/>
+</svg>
